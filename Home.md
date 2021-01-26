@@ -106,7 +106,9 @@ aws configure
 
 Use the following command to build the image:
 
-    $ docker build -t reconftw/reconftw .
+```
+docker build -t reconftw/reconftw .
+```
 
 ## Docker usage
 
