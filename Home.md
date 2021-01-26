@@ -107,36 +107,36 @@ I recommend running the Docker container with the `--rm` parameter when using re
 
 **Full scan:**
 
-    $ docker run -it --rm mablanco/reconftw -d example.com -a
+    $ docker run -it --rm reconftw/reconftw -d example.com -a
 
 **Subdomains scan:**
 
-    $ docker run -it --rm mablanco/reconftw -d example.com -s
+    $ docker run -it --rm reconftw/reconftw -d example.com -s
 
 **Web scan:**
 
-    $ docker run -it --rm mablanco/reconftw -d example.com -w
+    $ docker run -it --rm reconftw/reconftw -d example.com -w
 
 **Dorks:**
 
-    $ docker run -it --rm mablanco/reconftw -d example.com -g
+    $ docker run -it --rm reconftw/reconftw -d example.com -g
 
 When using a list of targets, load it into the container using volumes. For example:
 
-    $ docker run -it --rm -v $PWD/targets.txt:/app/targets.txt mablanco/reconftw -l /app/targets.txt -a
+    $ docker run -it --rm -v $PWD/targets.txt:/app/targets.txt reconftw/reconftw -l /app/targets.txt -a
 
 More info and examples are available in the inline help:
 
-    $ docker run --rm mablanco/reconftw
+    $ docker run --rm reconftw/reconftw
 ## How to build this image
 
 Use the following command to build the image with the `latest` tag:
 
-    $ docker build -t mablanco/reconftw .
+    $ docker build -t reconftw/reconftw .
 
 It will fetch from the source code repository the release version specified in the RECONFTW_VERSION variable inside the Dockerfile. In case you want to build a different version, browse the available releases from <https://github.com/six2dez/reconftw/releases> and then use this command:
 
-    $ docker build --build-arg RECONFTW_VERSION=<release> -t mablanco/reconftw:<release> .
+    $ docker build --build-arg RECONFTW_VERSION=<release> -t reconftw/reconftw:<release> .
 
 If you want to build the bleeding edge code, use `main` as value for the RECONFTW_VERSION variable in the previous command.
 
