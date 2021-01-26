@@ -100,43 +100,34 @@ Get your AWS Access & Secret Key ID from [here](https://console.aws.amazon.com/i
 aws configure
 ```
 
-# Docker usage
-## How to use this image
+# Docker
 
-I recommend running the Docker container with the `--rm` parameter when using reconftw as a CLI tool, which will remove the container after finishing its execution.
+## Build image
 
-**Full scan:**
-
-    $ docker run -it --rm reconftw/reconftw -d example.com -a
-
-**Subdomains scan:**
-
-    $ docker run -it --rm reconftw/reconftw -d example.com -s
-
-**Web scan:**
-
-    $ docker run -it --rm reconftw/reconftw -d example.com -w
-
-**Dorks:**
-
-    $ docker run -it --rm reconftw/reconftw -d example.com -g
-
-When using a list of targets, load it into the container using volumes. For example:
-
-    $ docker run -it --rm -v $PWD/targets.txt:/app/targets.txt reconftw/reconftw -l /app/targets.txt -a
-
-More info and examples are available in the inline help:
-
-    $ docker run --rm reconftw/reconftw
-## How to build this image
-
-Use the following command to build the image with the `latest` tag:
+Use the following command to build the image:
 
     $ docker build -t reconftw/reconftw .
 
-It will fetch from the source code repository the release version specified in the RECONFTW_VERSION variable inside the Dockerfile. In case you want to build a different version, browse the available releases from <https://github.com/six2dez/reconftw/releases> and then use this command:
+## Docker usage
 
-    $ docker build --build-arg RECONFTW_VERSION=<release> -t reconftw/reconftw:<release> .
+More info and examples are available in the inline help:
 
-If you want to build the bleeding edge code, use `main` as value for the RECONFTW_VERSION variable in the previous command.
+```
+docker run --rm reconftw/reconftw -h
+```
+
+Full scan:
+
+```
+docker run --rm reconftw/reconftw -d target.tld -a
+```
+
+When using a list of targets, load it into the container using volumes. For example:
+
+```
+docker run -it --rm -v $PWD/targets.txt:/app/targets.txt reconftw/reconftw -l /app/targets.txt -a
+```
+
+
+
 
