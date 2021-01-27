@@ -21,12 +21,12 @@
 - ReconFTW requires **go1.14+** to install successfully.  
 *If not installed follow the steps below.*  
 ### From Binary
-```sh
- wget https://golang.org/dl/go1.15.7.linux-amd64.tar.gz
- tar -C /usr/local -xzf go1.15.7.linux-amd64.tar.gz
+```bash
+wget https://golang.org/dl/go1.15.7.linux-amd64.tar.gz
+tar -C /usr/local -xzf go1.15.7.linux-amd64.tar.gz
 ```
 ### Configuring ```$PATH ```
-Add the following lines in your .bashrc/,.zshrc/
+Add the following lines in your ```.bashrc``` , ```.zshrc```
 ```bash
 export GOROOT=/usr/local/go
 export GOPATH=$HOME/go
@@ -34,11 +34,11 @@ export PATH=$GOPATH/bin:$GOROOT/bin:$PATH
 ```
 
  ### Clone reconFTW repository
-```sh
- git clone https://github.com/six2dez/reconftw.git
- cd reconFTW
- chmod +x *.sh
- ./install.sh
+```bash
+git clone https://github.com/six2dez/reconftw.git
+cd reconFTW
+chmod +x *.sh
+./install.sh
 ```
 
 ***
@@ -92,13 +92,6 @@ Services for setting up SSRF Server:-
 1. [Canarytokens](https://canarytokens.org/)  
 
 Eg:```COLLAB_SERVER=XXXXXXXXXX```  
-
-### Configure AWS-CLI
-To check the ACL permissions for Amazon S3 Bucket its necessary to configure aws-cli.  
-Get your AWS Access & Secret Key ID from [here](https://console.aws.amazon.com/iam/home?#/security_credentials)
-```
-aws configure
-```
 
 # Docker
 
