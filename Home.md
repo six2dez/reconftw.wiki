@@ -5,9 +5,8 @@
 * [Post Installation Guide](#Post-Installation-Guide)
   * [Amass Config](#Amass-Config)
   * [Subfinder Config](#Subfinder-Config)
-  * [Git-hound Config](#Git-hound-Config)
+  * [Github tokens](#Github-tokens)
   * [Favup Config](#Favup-Config)
-  * [github-endpoints.py](#Github-endpoints.py)
   * [Blind XSS Server](#Blind-XSS-Server)
   * [SSRF Server](#SSRF-Server)  
   * [AWS configure](#Configure-AWS-CLI)
@@ -58,38 +57,26 @@ Subfinder to work with certain services, you will need to have setup API keys
 | ---------------- | ---- |
 | Linux / Unix |  `$HOME/.config/subfinder/config.yaml` |
 
-### Git-hound Config
-Create a  `~/.githound/config.yml` with your GitHub username and password. Optionally, include your 2FA TOTP seed.  
-See [config.example.yml](https://github.com/tillson/git-hound/blob/master/config.example.yml).
-```
-# Required
-github_username: reconFTW
-github_password: password
-# Optional
-#github_totp_seed: ABCDEF1234567890 # Obtained via https://github.com/settings/two_factor_authentication/verify
-```
+### Github tokens
+Create a `~/Tools/.github_tokens` file with your tokens, 1 per line. See how [here](https://docs.github.com/en/github/authenticating-to-github/creating-a-personal-access-token).
 
 ### Favup Config
 Run the following command  
 `shodan init [Your-API-Key]`
 
-### Github-endpoints.py
-Searching on GitHub for extra-subdomains, relative URL's require a GitHub token.  
-Include a variable called ```GITHUB_TOKEN``` containing your GitHub token in your terminals configuration file(.bashrc/.zshrc/../../../)  
-Eg: ```GITHUB_TOKEN=XXXXXXXXXXXXXXX```
-
 ### Blind XSS Server
-Script includes a tool called [Dalfox](https://github.com/hahwul/dalfox) which requires a server for detection.  
-Creating an account on [XSS Hunter](https://xsshunter.com/app),will provide you with your own  personalized server.
+Script includes a tool called [XSStrike](https://github.com/s0md3v/XSStrike) which can use a server for detection (optional).  
+Creating an account on [XSS Hunter](https://xsshunter.com/app), will provide you with your own  personalized server.
 Store your personal server into an environment variable in your terminal's configuration file(.bashrc/.zshrc/../../../)  
 Eg: ```XSS_SERVER=<username>.xss.ht```
 
 ### SSRF Server  
 To get inbound requests for finding potential SSRF its necessary to setup your own ```COLLAB_SERVER```  
-Services for setting up SSRF Server:-  
+- Services for setting up SSRF Server:  
 1. [Webhook](https://webhook.site/)  
-1. [RequestCatcher](https://requestcatcher.com/)  
-1. [Canarytokens](https://canarytokens.org/)  
+2. [RequestCatcher](https://requestcatcher.com/)  
+3. [Canarytokens](https://canarytokens.org/)  
+4. [Burp](https://portswigger.net/burp/pro) Collaborator server
 
 Eg:```COLLAB_SERVER=XXXXXXXXXX```  
 
