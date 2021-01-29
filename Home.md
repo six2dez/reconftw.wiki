@@ -58,7 +58,7 @@ Subfinder to work with certain services, you will need to have setup API keys
 | Linux / Unix |  `$HOME/.config/subfinder/config.yaml` |
 
 ### Github tokens
-Create a `~/Tools/.github_tokens` file with your tokens, 1 per line. See how [here](https://docs.github.com/en/github/authenticating-to-github/creating-a-personal-access-token).
+Create a `~/Tools/.github_tokens` file with your tokens, 1 per line. Recommended > 5, see how to create [here](https://docs.github.com/en/github/authenticating-to-github/creating-a-personal-access-token).
 
 ### Favup Config
 Run the following command  
