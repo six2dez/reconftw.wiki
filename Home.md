@@ -9,7 +9,6 @@
   * [Favup Config](#Favup-Config)
   * [Blind XSS Server](#Blind-XSS-Server)
   * [SSRF Server](#SSRF-Server)  
-  * [AWS configure](#Configure-AWS-CLI)
 * [Docker usage](#Docker-usage)
 
  
@@ -58,7 +57,16 @@ Subfinder to work with certain services, you will need to have setup API keys
 | Linux / Unix |  `$HOME/.config/subfinder/config.yaml` |
 
 ### Github tokens
-Create a `~/Tools/.github_tokens` file with your tokens, 1 per line. Recommended > 5, see how to create [here](https://docs.github.com/en/github/authenticating-to-github/creating-a-personal-access-token).
+* Add your GitHub personal tokens in ```~/Tools/.github_tokens``` ,1 per line.  
+* Its recommended to add > 5 GitHub Personal Access Tokens. See [here](https://docs.github.com/en/github/authenticating-to-github/creating-a-personal-access-token) how to create them.  
+* Use multiple tokens from separate GitHub accounts to provide the best results.
+```
+d2fec3d6e6712a985259522acec
+0e8e24ad765d1550abe13347c48
+5da53a644c6aaa5874f669a0218
+15977496cc613e33cdb15b83693
+46df7cecc76537e229ef069eb63
+```
 
 ### Favup Config
 Run the following command  
@@ -67,7 +75,7 @@ Run the following command
 ### Blind XSS Server
 Script includes a tool called [XSStrike](https://github.com/s0md3v/XSStrike) which can use a server for detection (optional).  
 Creating an account on [XSS Hunter](https://xsshunter.com/app), will provide you with your own  personalized server.
-Store your personal server into an environment variable in your terminal's configuration file(.bashrc/.zshrc/../../../)  
+Store your personal server into an environment variable in your terminal's configuration file(```.bashrc```/```.zshrc```)  
 Eg: ```XSS_SERVER=<username>.xss.ht```
 
 ### SSRF Server  
