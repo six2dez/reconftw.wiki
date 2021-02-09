@@ -9,6 +9,7 @@
   * [Favup Config](#Favup-Config)
   * [Blind XSS Server](#Blind-XSS-Server)
   * [SSRF Server](#SSRF-Server)  
+  * [Notify configuration](#Notify-configuration)
 * [Docker usage](#Docker-usage)
 
  
@@ -18,12 +19,13 @@
 ## Configuring Go-lang
 - ReconFTW requires **go1.14+** to install successfully.  
 *If not installed follow the steps below.*  
-### From Binary
+
+#### From Binary
 ```bash
-wget https://golang.org/dl/go1.15.7.linux-amd64.tar.gz
-tar -C /usr/local -xzf go1.15.7.linux-amd64.tar.gz
+▶ wget https://golang.org/dl/go1.15.7.linux-amd64.tar.gz
+▶ tar -C /usr/local -xzf go1.15.7.linux-amd64.tar.gz
 ```
-### Configuring ```$PATH ```
+#### Configuring ```$PATH ```
 Add the following lines in your ```.bashrc``` , ```.zshrc```
 ```bash
 export GOROOT=/usr/local/go
@@ -31,12 +33,12 @@ export GOPATH=$HOME/go
 export PATH=$GOPATH/bin:$GOROOT/bin:$PATH
 ```
 
- ### Clone reconFTW repository
+ ## Clone reconFTW repository
 ```bash
-git clone https://github.com/six2dez/reconftw.git
-cd reconftw
-chmod +x *.sh
-./install.sh
+▶ git clone https://github.com/six2dez/reconftw.git
+▶ cd reconftw
+▶ chmod +x *.sh
+▶ ./install.sh
 ```
 
 ***
@@ -57,8 +59,9 @@ Subfinder to work with certain services, you will need to have setup API keys
 | Linux / Unix |  `$HOME/.config/subfinder/config.yaml` |
 
 ### Github tokens
+* GitDorker & github-ednpoints both require GitHUb Personal Access Tokens.
 * Add your GitHub personal tokens in ```~/Tools/.github_tokens``` ,1 per line.  
-* Its recommended to add > 5 GitHub Personal Access Tokens. See [here](https://docs.github.com/en/github/authenticating-to-github/creating-a-personal-access-token) how to create them.  
+* Its recommended to add > 5 GitHub Personal Access Tokens,each from 2 different accounts. See [here](https://docs.github.com/en/github/authenticating-to-github/creating-a-personal-access-token) how to create them.  
 * Use multiple tokens from separate GitHub accounts to provide the best results.
 ```
 d2fec3d6e6712a985259522acec
@@ -70,7 +73,9 @@ d2fec3d6e6712a985259522acec
 
 ### Favup Config
 Run the following command  
-`shodan init [Your-API-Key]`
+```
+shodan init [Your-API-Key] 
+```
 
 ### Blind XSS Server
 Script includes a tool called [XSStrike](https://github.com/s0md3v/XSStrike) which can use a server for detection (optional).  
@@ -79,7 +84,7 @@ Store your personal server into an environment variable in your terminal's confi
 Eg: ```XSS_SERVER=<username>.xss.ht```
 
 ### SSRF Server  
-To get inbound requests for finding potential SSRF its necessary to setup your own ```COLLAB_SERVER```  
+- To get inbound requests for finding potential SSRF its necessary to setup your own ```COLLAB_SERVER```  
 - Services for setting up SSRF Server:  
 1. [Webhook](https://webhook.site/)  
 2. [RequestCatcher](https://requestcatcher.com/)  
@@ -88,6 +93,15 @@ To get inbound requests for finding potential SSRF its necessary to setup your o
 
 Eg:```COLLAB_SERVER=XXXXXXXXXX```  
 
+### Notify configuration
+* **Notify** is used to send ReconFTW progress notifications via Slack and Discord.     
+* The default config file should be located in `$HOME/.config/notify/notify.conf`  
+1. [Creating Discord webhook](https://support.discord.com/hc/en-us/articles/228383668-Intro-to-Webhooks)
+2. [Creating Slack webhook](https://slack.com/intl/en-it/help/articles/115005265063-Incoming-webhooks-for-Slack)
+3. [Creating Telegram bot](https://core.telegram.org/bots#3-how-do-i-create-a-bot)
+
+***
+
 # Docker
 
 ## Build image
@@ -95,7 +109,7 @@ Eg:```COLLAB_SERVER=XXXXXXXXXX```
 Use the following command to build the image:
 
 ```
-docker build -t reconftw/reconftw .
+▶ docker build -t reconftw/reconftw .
 ```
 
 ## Docker usage
@@ -103,21 +117,17 @@ docker build -t reconftw/reconftw .
 More info and examples are available in the inline help:
 
 ```
-docker run --rm reconftw/reconftw -h
+▶ docker run --rm reconftw/reconftw -h
 ```
 
 Full scan:
 
 ```
-docker run --rm reconftw/reconftw -d target.tld -a
+▶ docker run --rm reconftw/reconftw -d target.com -a
 ```
 
 When using a list of targets, load it into the container using volumes. For example:
 
 ```
-docker run -it --rm -v $PWD/targets.txt:/app/targets.txt reconftw/reconftw -l /app/targets.txt -a
+▶ docker run -it --rm -v $PWD/targets.txt:/app/targets.txt reconftw/reconftw -l /app/targets.txt -a
 ```
-
-
-
-
