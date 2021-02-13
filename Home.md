@@ -104,30 +104,29 @@ Eg:```COLLAB_SERVER=XXXXXXXXXX```
 
 # Docker
 
+To properly set up Docker container you should modify some files to adequate it to your needs. 
+Read [Post Installation Guide](https://github.com/six2dez/reconftw/wiki#post-installation-guide) to know kind of information should be placed in each file.
+
+Inside ''Docker'' folder there are five files and each corresponds to some kind of customizable setting as explained below:
+| File | Instructions |
+| ---------------- | ---- |
+| Dockerfile | Edit the beginning lines [COLLAB_SERVER](https://github.com/six2dez/reconftw/wiki#ssrf-server), [XSS_SERVER](https://github.com/six2dez/reconftw/wiki#blind-xss-server) and SHODAN_API_KEY |
+| github_tokens.txt | Take a look [here](https://github.com/six2dez/reconftw/wiki#github-tokens) |
+| notify.conf | Add your webhooks in this file as default Notify (or just copy the one you use here) |
+| subfinder_config.yaml | Add your API keys in this file as default Subfinder (or just copy the one you use here) |
+
+After you have set up the files you can build the image.
+
 ## Build image
 
-Use the following command to build the image:
+```
+▶ cd Docker && docker build -t reconftw .
+```
+## Run container
 
 ```
-▶ docker build -t reconftw/reconftw .
+▶ docker run -it reconftw /bin/bash
 ```
+After that you should have a prompt inside reconftw folder and the usage at this point is the same as always
 
-## Docker usage
-
-More info and examples are available in the inline help:
-
-```
-▶ docker run --rm reconftw/reconftw -h
-```
-
-Full scan:
-
-```
-▶ docker run --rm reconftw/reconftw -d target.com -a
-```
-
-When using a list of targets, load it into the container using volumes. For example:
-
-```
-▶ docker run -it --rm -v $PWD/targets.txt:/app/targets.txt reconftw/reconftw -l /app/targets.txt -a
-```
+![Docker](https://github.com/six2dez/reconftw/blob/main/images/docker.png)
