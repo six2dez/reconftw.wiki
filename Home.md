@@ -102,7 +102,7 @@ Eg:```COLLAB_SERVER=XXXXXXXXXX```
 
 ***
 
-# Docker
+# Docker usage
 
 To properly set up Docker container you should modify some files to adequate it to your needs. 
 Read [Post Installation Guide](https://github.com/six2dez/reconftw/wiki#post-installation-guide) to know kind of information should be placed in each file.
