@@ -160,6 +160,8 @@ Supports option for user-defined output directory of the results.
 To properly set up Docker container you should modify some files to adequate it to your needs. 
 Read [Post Installation Guide](https://github.com/six2dez/reconftw/wiki#post-installation-guide) to know kind of information should be placed in each file.
 
+** **Also it's available in [DockerHub](https://hub.docker.com/r/six2dez/reconftw)** **
+
 Inside ''Docker'' folder there are five files and each corresponds to some kind of customizable setting as explained below:
 | File | Instructions |
 | ---------------- | ---- |
