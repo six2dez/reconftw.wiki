@@ -1,4 +1,3 @@
-# Usage Guide
 ## Table of Contents
 
 * [Target Options](#Target-Options)
