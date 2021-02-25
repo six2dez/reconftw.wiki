@@ -1,5 +1,3 @@
-# Installation Guide 
-
 ## Configuring Golang
 - ReconFTW requires **go1.14+** to install successfully.  
 *Installer provided should installs Golang in your system.*  
