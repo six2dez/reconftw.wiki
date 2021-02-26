@@ -8,7 +8,7 @@
 ***
 
 ## Target Options
-<b>Target</b> could be a domain or a subdomain. It important to specify a target for a scan. Also ReconFTW has ability to import a list of target from a text file._(The targets must be specified one on each line)_
+<b>Target</b> could be a domain or a subdomain. It important to specify a target for a scan. Also reconFTW has ability to import a list of target from a text file._(The targets must be specified one on each line)_
 
 | Subcommand | Description |
 |------------|-------------|
@@ -18,7 +18,7 @@
 
 
 ## Mode Options
-* ReconFTW supports several mode options. It's best preferred to use ```all checks```. But depending on your needs you can select the required mode.  
+* reconFTW supports several mode options. It's best preferred to use ```all checks```. But depending on your needs you can select the required mode.  
 * Changes in the mode options results in varying execution time of the script.  
 
 | Subcommand | Description |
@@ -31,7 +31,7 @@
 | -h              | Show help section |
 
 ## General Options  
-* Some checks/tasks of ReconFTW take a longer time and generate a lot of web traffic.   
+* Some checks/tasks of reconFTW take a longer time and generate a lot of web traffic.   
 * You can enable these tasks by using the following options. 
  
 | Subcommand | Description |
