@@ -145,7 +145,7 @@ Eg: ```XSS_SERVER=<username>.xss.ht```
 Eg:```COLLAB_SERVER=XXXXXXXXXX```  
 
 ### Notify configuration
-* **Notify** is used to send ReconFTW progress notifications via Slack and Discord.     
+* **Notify** is used to send reconFTW progress notifications via Slack and Discord.     
 * The default config file should be located in `$HOME/.config/notify/notify.conf`  
 1. [Creating Discord webhook](https://support.discord.com/hc/en-us/articles/228383668-Intro-to-Webhooks)
 2. [Creating Slack webhook](https://slack.com/intl/en-it/help/articles/115005265063-Incoming-webhooks-for-Slack)
