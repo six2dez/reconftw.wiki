@@ -1,4 +1,4 @@
-# ReconFTW 
+# reconFTW 
 
 ## Table of Contents
 * [Installation Guide](https://github.com/six2dez/reconftw/wiki/Installation-Guide)
