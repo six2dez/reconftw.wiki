@@ -21,14 +21,15 @@
 * reconFTW supports several mode options. It's best preferred to use ```all checks```. But depending on your needs you can select the required mode.  
 * Changes in the mode options results in varying execution time of the script.  
 
-| Subcommand | Description |
-|------------|-------------|
-| -a              | Perform all checks |
-| -s              | Full subdomain scan (Subs, tko and probe) |
-| -w              | Perform web checks only without subs (-l required) |
-| -i              | Check whether tools required are present or not |
-| -v              | Verbose/Debug Mode |
-| -h              | Show help section |
+| Subcommand| Description |
+|------|-------------|
+| -r | Recon - Full recon process (only recon without attacks) |
+| -s | Subdomains - Search subdomains, check tko and web probe |
+| -p | Passive - Performs only passive steps |
+| -a | All - Perform all checks and exploitations |
+| -w | Web - Just web checks from list provided |
+| -v | Verbose - Prints everything including errors, for debug purposes |
+| -h | Help - Show this help |
 
 ## General Options  
 * Some checks/tasks of reconFTW take a longer time and generate a lot of web traffic.   
