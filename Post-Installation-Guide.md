@@ -109,6 +109,13 @@ Subfinder to work with certain services, you will need to have setup API keys
 | ---------------- | ---- |
 | Linux / Unix |  `$HOME/.config/subfinder/config.yaml` |
 
+### theHarvester Config
+theHarvester needs some API keys to extract as much info as it can.  
+For more info look [here](https://github.com/laramies/theHarvester/wiki/Installation#api-keys)
+| Operating System | Path |
+| ---------------- | ---- |
+| Linux / Unix |  `$tools/theHarvester/api-keys.yml` |
+
 ### Github tokens
 * GitDorker & github-ednpoints both require GitHUb Personal Access Tokens.
 * Add your GitHub personal tokens in ```~/Tools/.github_tokens``` ,1 per line.  
