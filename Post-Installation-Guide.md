@@ -114,7 +114,14 @@ theHarvester needs some API keys to extract as much info as it can.
 For more info look [here](https://github.com/laramies/theHarvester/wiki/Installation#api-keys)
 | Operating System | Path |
 | ---------------- | ---- |
-| Linux / Unix |  `$tools/theHarvester/api-keys.yml` |
+| Linux / Unix |  `~/Tools/theHarvester/api-keys.yml` |
+
+### H8mail Config
+H8mail needs some API keys to extract as much info as it can.  
+For more info look [here](https://github.com/khast3x/h8mail/wiki/Using-APIs)
+| Operating System | Path |
+| ---------------- | ---- |
+| Linux / Unix |  `~/Tools/h8mail_config.ini` |
 
 ### Github tokens
 * GitDorker & github-ednpoints both require GitHUb Personal Access Tokens.
