@@ -4,8 +4,8 @@
 
 #### From Binary
 ```bash
-▶ wget https://golang.org/dl/go1.15.7.linux-amd64.tar.gz
-▶ tar -C /usr/local -xzf go1.15.7.linux-amd64.tar.gz
+▶ wget https://golang.org/dl/go1.15.10.linux-amd64.tar.gz
+▶ tar -C /usr/local -xzf go1.15.10.linux-amd64.tar.gz
 ```
 #### Configuring ```$PATH ```
 Add the following lines in your ```.bashrc``` , ```.zshrc```
