@@ -38,7 +38,6 @@
 | Subcommand | Description |
 |------------|-------------|
 |--deep      | Deep scan (Enable some slow options for deeper scan) |
-|--fs        | Full scope (Enable the widest scope * .domain. * options) |
 
 
 ## Output Options
