@@ -18,7 +18,7 @@ export PATH=$GOPATH/bin:$GOROOT/bin:$PATH
  ## Clone reconFTW repository
 ```bash
 ▶ git clone https://github.com/six2dez/reconftw.git
-▶ cd reconftw
+▶ cd reconftw/
 ▶ ./install.sh
 ```
 
