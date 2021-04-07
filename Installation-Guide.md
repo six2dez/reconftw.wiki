@@ -19,7 +19,6 @@ export PATH=$GOPATH/bin:$GOROOT/bin:$PATH
 ```bash
 ▶ git clone https://github.com/six2dez/reconftw.git
 ▶ cd reconftw
-▶ chmod +x *.sh
 ▶ ./install.sh
 ```
 
