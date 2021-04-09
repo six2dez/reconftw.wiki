@@ -53,13 +53,13 @@ Here you can define some API keys, values or tokens used for some tools, it also
 
 | OPTION | Default | Description |
 |------------|-------------|--|
-| SHODAN_API_KEY | XXXXXXXXXXXXX | Shodan API key |
-| XSS_SERVER | XXXXXXXXXXXXXXXXX | Domain for blind XSS attacks (i.e. six2dez.xss.ht) |
-| COLLAB_SERVER | XXXXXXXXXXXXXXXXX | Collaborator server for SSRF tests |
-| findomain_virustotal_token | XXXXXXXXXXXXXXXXX | Findomain VT token |
-| findomain_spyse_token | XXXXXXXXXXXXXXXXX | Findomain Spyse token  |
-| findomain_securitytrails_token | XXXXXXXXXXXXXXXXX | Findomain ST token |
-| findomain_fb_token | XXXXXXXXXXXXXXXXX | Findomain FB token |
+| SHODAN_API_KEY | | Shodan API key |
+| XSS_SERVER | | Domain for blind XSS attacks (i.e. six2dez.xss.ht) |
+| COLLAB_SERVER | | Collaborator server for SSRF tests |
+| findomain_virustotal_token | | Findomain VT token |
+| findomain_spyse_token | | Findomain Spyse token  |
+| findomain_securitytrails_token | | Findomain ST token |
+| findomain_fb_token | | Findomain FB token |
 
 ## File descriptors
 As you can see, reconFTW doesn't outputs the original stdout of the tools, this is because is redirected because of a clean output, you can comment this vars to output everything (same behavior of -v flag), or just comment DEGUB_ERROR to show only tools errors
