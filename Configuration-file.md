@@ -1,6 +1,4 @@
-# Configuration file
-
-The reconftw.cfg file is the way to have complete control of all the functions and options of the script. The following explains what each of the options is for:
+reconftw.cfg file is the way to have complete control of all the functions and options of the script. The following explains what each of the options is for:
 
 ## Output colors
 Just the color to be printed depending on the message typed. [Here](https://misc.flogisoft.com/bash/tip_colors_and_formatting) you can find a good guide to change those colors if you want.  
