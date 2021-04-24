@@ -6,4 +6,5 @@
 * [Usage guide](https://github.com/six2dez/reconftw/wiki/2.-Usage-Guide)
 * [Config file options](https://github.com/six2dez/reconftw/wiki/3.-Configuration-file)
 * [Docker usage](https://github.com/six2dez/reconftw/wiki/4.-Docker)
-* [Output files](https://github.com/six2dez/reconftw/wiki/5.-Output-files)
+* [Axiom version](https://github.com/six2dez/reconftw/wiki/5.-Axiom-version)
+* [Output files](https://github.com/six2dez/reconftw/wiki/6.-Output-files)
