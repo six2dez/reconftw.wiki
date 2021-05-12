@@ -8,3 +8,4 @@
 * [Docker usage](https://github.com/six2dez/reconftw/wiki/4.-Docker)
 * [Axiom version](https://github.com/six2dez/reconftw/wiki/5.-Axiom-version)
 * [Output files](https://github.com/six2dez/reconftw/wiki/6.-Output-files)
+* [FAQs](https://github.com/six2dez/reconftw/wiki/7.-FAQs)
