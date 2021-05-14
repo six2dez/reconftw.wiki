@@ -1,4 +1,7 @@
-# reconFTW 
+# ReconFTW :sparkles:
+
+<a href="https://github.com/six2dez/reconftw"><img src="https://github.com/six2dez/reconftw/blob/main/images/banner.png" alt="reconftw"></a>
+
 
 ## Table of Contents
 * [Installation Guide](https://github.com/six2dez/reconftw/wiki/0.-Installation-Guide)
