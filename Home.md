@@ -28,8 +28,6 @@
 5. [Ax Framework Version](5.-Axiom-version) - Using reconFTW with the Ax Framework for distributed scanning.
 6. [Output Files](6.-Output-files) - Understanding the structure and content of reconFTW’s output.
 7. [FAQs](7.-FAQs) - Answers to common questions and troubleshooting tips.
-8. [AI Integration](8.-AI-Integration) - Generating reports with AI-powered analysis.
-9. [Data Management](9.-Data-Management) - Managing scan data and API keys securely.
 
 ## Getting Started
 To get started with reconFTW, follow the [Installation Guide](0.-Installation-Guide) to set up the tool on your system. For quick reference, check the [Usage Guide](2.-Usage-Guide) for example commands. Join our [Discord server](https://discord.gg/R5DdXVEdTy) or [Telegram group](https://t.me/joinchat/TO_R8NYFhhbmI5co) for community support.
