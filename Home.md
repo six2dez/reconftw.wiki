@@ -20,16 +20,16 @@
 **Disclaimer:** Usage of reconFTW for attacking targets without prior consent is illegal. It is the user's responsibility to obey all applicable laws. The developers assume no liability for misuse or damage caused by this tool. Use responsibly.
 
 ## Table of Contents
-1. [Installation Guide](0.-Installation-Guide) - Step-by-step instructions for setting up reconFTW on various platforms.
-2. [Post-Installation Guide](1.-Post-Installation-Guide) - Configuring tools, APIs, and dependencies after installation.
-3. [Usage Guide](2.-Usage-Guide) - How to run reconFTW with different modes and options.
-4. [Configuration File](3.-Configuration-file) - Detailed explanation of `reconftw.cfg` options.
-5. [Docker Usage](4.-Docker) - Running reconFTW in a Docker container.
-6. [Ax Framework Version](5.-Axiom-version) - Using reconFTW with the Ax Framework for distributed scanning.
-7. [Output Files](6.-Output-files) - Understanding the structure and content of reconFTW’s output.
-8. [FAQs](7.-FAQs) - Answers to common questions and troubleshooting tips.
-9. [AI Integration](8.-AI-Integration) - Generating reports with AI-powered analysis.
-10. [Data Management](9.-Data-Management) - Managing scan data and API keys securely.
+0. [Installation Guide](0.-Installation-Guide) - Step-by-step instructions for setting up reconFTW on various platforms.
+1. [Post-Installation Guide](1.-Post-Installation-Guide) - Configuring tools, APIs, and dependencies after installation.
+2. [Usage Guide](2.-Usage-Guide) - How to run reconFTW with different modes and options.
+3. [Configuration File](3.-Configuration-file) - Detailed explanation of `reconftw.cfg` options.
+4. [Docker Usage](4.-Docker) - Running reconFTW in a Docker container.
+5. [Ax Framework Version](5.-Axiom-version) - Using reconFTW with the Ax Framework for distributed scanning.
+6. [Output Files](6.-Output-files) - Understanding the structure and content of reconFTW’s output.
+7. [FAQs](7.-FAQs) - Answers to common questions and troubleshooting tips.
+8. [AI Integration](8.-AI-Integration) - Generating reports with AI-powered analysis.
+9. [Data Management](9.-Data-Management) - Managing scan data and API keys securely.
 
 ## Getting Started
 To get started with reconFTW, follow the [Installation Guide](0.-Installation-Guide) to set up the tool on your system. For quick reference, check the [Usage Guide](2.-Usage-Guide) for example commands. Join our [Discord server](https://discord.gg/R5DdXVEdTy) or [Telegram group](https://t.me/joinchat/TO_R8NYFhhbmI5co) for community support.
